@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>tbot223 — Portfolio</title>
+  <meta name="description" content="tbot223 personal intro page" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg" aria-hidden="true"></div>
+
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="brand" href="#top">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__text">Tbot223</span>
+      </a>
+
+      <nav class="nav__links">
+        <a href="#about">About</a>
+        <a href="#highlights">Highlights</a>
+        <a href="#projects">Projects</a>
+        <a href="#now">Now</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="btn btn--ghost" id="copyEmailBtn" type="button">Email</button>
+        <a class="btn btn--primary" id="githubBtn" href="#" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap" id="top">
+    <section class="hero">
+      <div class="hero__top">
+        <p class="eyebrow">Student · Builder</p>
+        <span class="status" aria-label="status">Learning</span>
+      </div>
+
+      <h1 class="title">
+        설계는 단단하게.<br />
+        디테일은 조용하게.
+      </h1>
+
+      <p class="subtitle">
+        <b class="handle">Tbot223</b> · Systems · Performance · Tools<br/>
+        Rust·Python으로 “깨지지 않는 구조”를 만들고, 측정 기반으로 최적화하는 걸 좋아합니다.
+      </p>
+
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="#projects">프로젝트 보기</a>
+        <a class="btn btn--ghost" href="#contact">연락하기</a>
+      </div>
+
+      <div class="chips" aria-label="highlights">
+        <span class="chip">Rust</span>
+        <span class="chip">Python</span>
+        <span class="chip">System Design</span>
+        <span class="chip">Error Model</span>
+        <span class="chip">Performance</span>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card reveal" id="about">
+        <h2>About</h2>
+        <p>
+          “그냥 되게”가 아니라 “왜 되게인지”까지 납득해야 합니다.
+          실패 경로/예외를 먼저 설계하고, 안정성과 성능을 함께 가져가는 방향을 선호해요.
+        </p>
+      </article>
+
+      <article class="card reveal" id="skills">
+        <h2>Skills</h2>
+        <p class="muted">관심 분야 / 자주 쓰는 도구</p>
+        <div class="pills">
+          <span class="pill">Rust</span>
+          <span class="pill">Python</span>
+          <span class="pill">Architecture</span>
+          <span class="pill">Concurrency</span>
+          <span class="pill">Testing</span>
+          <span class="pill">CLI Tools</span>
+        </div>
+      </article>
+
+      <!-- NEW: Highlights -->
+      <article class="card reveal" id="highlights">
+        <h2>Highlights</h2>
+        <p class="muted">내가 중요하게 보는 것 (3줄이면 충분)</p>
+        <div class="highlights">
+          <div class="hitem">
+            <b>Stability-first</b>
+            <p>실패 경로/예외부터 설계하고, 흔들리지 않는 기본기를 만든다.</p>
+          </div>
+          <div class="hitem">
+            <b>Measured performance</b>
+            <p>감이 아니라 측정으로 병목을 찾고, 필요한 최적화만 한다.</p>
+          </div>
+          <div class="hitem">
+            <b>Clean DX</b>
+            <p>사용자 경험(문서/에러 메시지/구성)을 깔끔하게 만드는 걸 좋아한다.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal" id="projects">
+        <div class="card__head">
+          <h2>Projects</h2>
+          <span class="muted">Selected work</span>
+        </div>
+        <div class="projects" id="projectsList"></div>
+      </article>
+
+      <!-- NEW: Now -->
+      <article class="card reveal" id="now">
+        <h2>Now</h2>
+        <p class="muted">요즘 하는 일(짧게) — 페이지를 ‘살아있게’ 만드는 치트키</p>
+        <ul class="now">
+          <li><span class="dot"></span> tbot223-core 라이브러리 구조 정리 및 모듈 개선</li>
+          <li><span class="dot"></span> Rust 학습 및 구조 실험</li>
+          <li><span class="dot"></span> 문서/테스트 보강을 통한 구조 안정성 강화</li>
+        </ul>
+      </article>
+
+      <article class="card reveal" id="contact">
+        <h2>Contact</h2>
+        <p class="muted">메일은 복사되고, 링크는 너 걸로 교체하면 끝.</p>
+        <div class="contact">
+          <button class="btn btn--ghost" id="copyEmailBtn2" type="button">📩 Email 복사</button>
+          <a class="btn btn--primary" id="githubBtn2" href="#" target="_blank" rel="noreferrer">⭐ GitHub</a>
+        </div>
+        <div class="sep"></div>
+        <p class="muted small">Tip: GitHub Pages로 바로 배포 가능</p>
+      </article>
+    </section>
+
+    <footer class="footer">
+      © <span id="year"></span> tbot223. Minimal, fast, and clean.
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
