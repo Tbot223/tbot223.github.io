@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Tbot223 — Portfolio</title>
-  <meta name="description" content="Tbot223 personal portfolio — Systems, Performance, Tools" />
+  <meta name="description" content="Tbot223 portfolio: systems, backend engineering, Python libraries, and financial market simulations." />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -18,17 +18,17 @@
       </a>
 
       <nav class="nav__links">
-        <a href="#about">About</a>
-        <a href="#highlights">Highlights</a>
-        <a href="#projects">Projects</a>
-        <a href="#now">Now</a>
-        <a href="#contact">Contact</a>
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#highlights" data-i18n="navHighlights">Highlights</a>
+        <a href="#projects" data-i18n="navProjects">Projects</a>
+        <a href="#now" data-i18n="navNow">Now</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
       </nav>
 
       <div class="nav__actions">
-        <button class="btn btn--ghost btn--lang" id="langBtn" type="button" aria-label="Switch language">KO</button>
-        <button class="btn btn--ghost" id="copyEmailBtn" type="button">Email</button>
-        <a class="btn btn--primary" id="githubBtn" href="#" target="_blank" rel="noreferrer">GitHub</a>
+        <button class="btn btn--ghost btn--lang" id="langBtn" type="button" aria-label="Switch to Korean">KO</button>
+        <button class="btn btn--ghost" id="copyEmailBtn" type="button" data-i18n="copyEmail">Email</button>
+        <a class="btn btn--primary" id="githubBtn" href="https://github.com/Tbot223" target="_blank" rel="noreferrer">GitHub</a>
       </div>
     </div>
   </header>
@@ -37,7 +37,7 @@
     <section class="hero">
       <div class="hero__top">
         <p class="eyebrow" data-i18n="eyebrow">Student · Builder</p>
-        <span class="status" aria-label="status" data-i18n="status">Learning</span>
+        <span class="status" aria-label="status" data-i18n="status">Learning &amp; building</span>
       </div>
 
       <h1 class="title" data-i18n-html="title">
@@ -46,8 +46,8 @@
       </h1>
 
       <p class="subtitle" data-i18n-html="subtitle">
-        <b class="handle">Tbot223</b> · Systems · Performance · Tools<br/>
-        I build unbreakable structures with Rust &amp; Python — optimizing by measurement while keeping safety first.
+        <b class="handle">Tbot223</b> · Systems · Backend · Simulation<br/>
+        I build predictable systems with Python and Go, focusing on explicit contracts, stability, and measured performance.
       </p>
 
       <div class="hero__cta">
@@ -56,10 +56,11 @@
       </div>
 
       <div class="chips" aria-label="tech stack">
-        <span class="chip">Rust</span>
         <span class="chip">Python</span>
+        <span class="chip">Go</span>
         <span class="chip">System Design</span>
-        <span class="chip">Error Model</span>
+        <span class="chip">Backend</span>
+        <span class="chip">Simulation</span>
         <span class="chip">Performance</span>
       </div>
     </section>
@@ -67,21 +68,25 @@
     <section class="grid">
       <article class="card reveal" id="about">
         <h2 data-i18n="aboutTitle">About</h2>
-        <p data-i18n="aboutDesc">
-          Self-taught high school student. I dig into "why it works" rather than "just make it work," reading official docs and building structure through code.
-        </p>
+        <p data-i18n="aboutDesc">I'm a self-taught high school developer in Korea. My projects range from reusable Python libraries to real-time financial market simulations. I learn by building, reading documentation, testing assumptions, and refining the systems I create.</p>
       </article>
 
       <article class="card reveal" id="skills">
-        <h2 data-i18n="skillsTitle">Skills</h2>
-        <p class="muted" data-i18n="skillsDesc">Interests / Frequently used tools</p>
+        <h2 data-i18n="skillsTitle">Skills & tools</h2>
+        <p class="muted" data-i18n="skillsDesc">Languages · Infrastructure · Engineering interests</p>
         <div class="pills">
-          <span class="pill">Rust</span>
           <span class="pill">Python</span>
-          <span class="pill">Architecture</span>
+          <span class="pill">Go</span>
+          <span class="pill">Rust</span>
+          <span class="pill">TypeScript</span>
+          <span class="pill">JavaScript</span>
+          <span class="pill">PostgreSQL</span>
+          <span class="pill">Docker</span>
+          <span class="pill">Linux</span>
+          <span class="pill">Git</span>
           <span class="pill">Concurrency</span>
+          <span class="pill">API Contracts</span>
           <span class="pill">Testing</span>
-          <span class="pill">CLI Tools</span>
         </div>
       </article>
 
@@ -92,15 +97,15 @@
         <div class="highlights">
           <div class="hitem">
             <b data-i18n="h1Title">Stability-first</b>
-            <p data-i18n="h1Desc">Design failure paths and exceptions first — build a foundation that doesn't shake.</p>
+            <p data-i18n="h1Desc">Design failure paths first, make operation outcomes explicit, and verify system contracts.</p>
           </div>
           <div class="hitem">
             <b data-i18n="h2Title">Measured performance</b>
-            <p data-i18n="h2Desc">Find bottlenecks through measurement, not gut feeling. Only optimize what's needed.</p>
+            <p data-i18n="h2Desc">Find bottlenecks through profiling and benchmarks rather than assumptions.</p>
           </div>
           <div class="hitem">
-            <b data-i18n="h3Title">Clean DX</b>
-            <p data-i18n="h3Desc">Docs, error messages, and config — structured so users never get lost.</p>
+            <b data-i18n="h3Title">Maintainable systems</b>
+            <p data-i18n="h3Desc">Keep boundaries clear, documentation useful, and complexity where it belongs.</p>
           </div>
         </div>
       </article>
@@ -108,7 +113,7 @@
       <article class="card reveal" id="projects">
         <div class="card__head">
           <h2 data-i18n="projectsTitle">Projects</h2>
-          <span class="muted" data-i18n="projectsDesc">Selected work · Click to visit GitHub</span>
+          <span class="muted" data-i18n="projectsDesc">Selected public and private work</span>
         </div>
         <div class="projects" id="projectsList"></div>
       </article>
@@ -118,9 +123,9 @@
         <h2 data-i18n="nowTitle">Now</h2>
         <p class="muted" data-i18n="nowDesc">What I'm up to lately</p>
         <ul class="now">
-          <li><span class="dot"></span> <span data-i18n="now1">Refining tbot223-core library structure and modules</span></li>
-          <li><span class="dot"></span> <span data-i18n="now2">Learning Rust and experimenting with architecture</span></li>
-          <li><span class="dot"></span> <span data-i18n="now3">Fixing bugs as found, improving tests and docs</span></li>
+          <li><span class="dot"></span> <span data-i18n="now1">Maintaining tbot223-core and rebuilding the tbot223-base alpha</span></li>
+          <li><span class="dot"></span> <span data-i18n="now2">Developing a Go-based financial market simulator</span></li>
+          <li><span class="dot"></span> <span data-i18n="now3">Refining API contracts, testing, and performance through experiments</span></li>
         </ul>
       </article>
 
@@ -128,7 +133,7 @@
         <h2 data-i18n="contactTitle">Contact</h2>
         <div class="contact">
           <button class="btn btn--ghost" id="copyEmailBtn2" type="button" data-i18n="contactEmail">📩 Copy Email</button>
-          <a class="btn btn--primary" id="githubBtn2" href="#" target="_blank" rel="noreferrer">⭐ GitHub</a>
+          <a class="btn btn--primary" id="githubBtn2" href="https://github.com/Tbot223" target="_blank" rel="noreferrer">⭐ GitHub</a>
         </div>
       </article>
     </section>
